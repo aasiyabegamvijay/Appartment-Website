@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;600;800&family=Rubik:wght@400;600&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <title>Vacation Rental</title>
+</head>
+
+<body>
+    <!-- Top Bar -->
+    <div class="head1">
+        <p><b>Phone:</b> +455 862943760 | <b>Email:</b> rentalapartment@gmail.com</p>
+        <div class="icon">
+            <i class="fa-brands fa-facebook-f"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-instagram"></i>
+            <i class="fa-solid fa-gear"></i>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <div class="head2">
+        <div class="logo">
+            <h2>Vacation</h2>
+            <h3>Rental</h3>
+        </div>
+
+        <nav class="nav-links">
+            <a href="#">HOME</a>
+            <a href="#">ABOUT</a>
+            <a href="#">SERVICES</a>
+            <a href="#">APARTMENT ROOM</a>
+            <a href="#">BLOG</a>
+            <a href="#">CONTACT</a>
+        </nav>
+    </div>
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <div class="hero-content">
+            <p>Welcome to Vacation Rental</p>
+            <h1>Rent an apartment<br>for your vacation</h1>
+
+            <div class="buttons">
+                <button class="btn primary">LEARN MORE</button>
+                <button class="btn secondary">CONTACT US</button>
+            </div>
+        </div>
+
+        <!-- Booking Form -->
+        <div class="form">
+            <h2>BOOK YOUR APARTMENT</h2>
+
+            <form>
+                <input type="text" placeholder="Full Name" required>
+
+                <div class="row">
+                    <input type="date" required>
+                    <input type="date" required>
+                </div>
+
+                <div class="row">
+                    <input type="number" placeholder="Adults" min="1" required>
+                    <input type="number" placeholder="Children" min="0">
+                </div>
+
+                <div class="row">
+                    <input type="tel" placeholder="Phone Number" required>
+                    <input type="time">
+                </div>
+
+                <input type="submit" value="Book Appointment Now">
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>

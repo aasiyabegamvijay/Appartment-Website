@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Nunito Sans', sans-serif;
+}
+
+/* Background */
+body {
+    background-image: url("./Assests/bg.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Top Header */
+.head1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(250, 113, 140);
+    color: white;
+    padding: 8px 50px;
+}
+
+.icon i {
+    margin-left: 15px;
+    cursor: pointer;
+}
+
+/* Navigation */
+.head2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 15px 50px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo h2 {
+    margin-right: 5px;
+}
+
+.logo h3 {
+    color: rgb(250, 113, 140);
+}
+
+.nav-links a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+}
+
+.nav-links a:hover {
+    color: rgb(250, 113, 140);
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    padding: 80px 50px;
+}
+
+/* Hero Text */
+.hero-content {
+    max-width: 50%;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 60px;
+    margin: 20px 0;
+}
+
+.hero-content p {
+    font-size: 18px;
+}
+
+/* Buttons */
+.buttons {
+    margin-top: 20px;
+}
+
+.btn {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.primary {
+    background-color: rgb(250, 113, 140);
+    color: white;
+}
+
+.secondary {
+    background-color: white;
+    color: black;
+    margin-left: 10px;
+}
+
+/* Form */
+.form {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    width: 350px;
+}
+
+.form h2 {
+    margin-bottom: 15px;
+}
+
+.form input {
+    width: 100%;
+    padding: 10px;
+    background-color: rgb(220, 220, 220);
+    border: none;
+    border-radius: 5px;
+    margin-bottom: 12px;
+}
+
+.row {
+    display: flex;
+    gap: 10px;
+}
+
+/* Submit Button */
+.form input[type="submit"] {
+    background-color: rgb(250, 113, 140);
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .hero {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-content {
+        max-width: 100%;
+        text-align: center;
+        margin-bottom: 40px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+}
